@@ -7,7 +7,7 @@ BEGIN:VEVENT
 SUMMARY:📺 „ Das Sommerhaus der Stars“
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-11-03-das-sommerhaus-der-stars@trash-tv-kalender
 DESCRIPTION:am: „ Das Sommerhaus der Stars“ : Wiedersehen am 3. Novemb
  er bei RTL+\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://www.tvmovie.de/n
@@ -19,7 +19,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Die Schweizer „Bachelorette“ mit Ariel
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-11-05-die-schweizer-bachelorette-mit-ariel@trash-tv-kalender
 DESCRIPTION:ab: Die Schweizer „Bachelorette“ mit Ariel : ab 5. Novembe
  r immer donnerstags eine Folge bei RTL+\n\nQuelle: TVMovie Trash-TV-Kalend
@@ -32,7 +32,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Prominent verwandt
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-11-10-prominent-verwandt@trash-tv-kalender
 DESCRIPTION:ab: Prominent verwandt : ab 10. November immer dienstags auf R
  TL+\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://www.tvmovie.de/news/tras
@@ -44,7 +44,7 @@ BEGIN:VEVENT
 SUMMARY:📺 The Power
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-11-17-the-power@trash-tv-kalender
 DESCRIPTION:finale am: The Power : dienstags je 10 neue Folgen auf Joyn un
  d immer dienstags und mittwochs \, um 22:30 Uhr\, auf ProSieben\, (Finale 
@@ -57,7 +57,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Das große Promi-Büßen
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-11-24-das-große-promi-büßen@trash-tv-kalender
 DESCRIPTION:ab: Das große Promi-Büßen : montags zwei neue Folgen bei Jo
  yn. Im Free-TV läuft die Staffel ab 24. November um 22:10 Uhr bei Sat.1\n
@@ -70,7 +70,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Virgin Island
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-11-25-virgin-island@trash-tv-kalender
 DESCRIPTION:ab: Virgin Island : ab 25. November bei RTL+\n\nQuelle: TVMovi
  e Trash-TV-Kalender\nhttps://www.tvmovie.de/news/trash-tv-kalender-sendete
@@ -82,7 +82,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Club der Reality Detektive auf Joyn
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-03-club-der-reality-detektive-auf-joyn@trash-tv-kalender
 DESCRIPTION:finale am: Club der Reality Detektive auf Joyn – Finale am 3
  . Dezember\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://www.tvmovie.de/ne
@@ -94,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Das große Promi-Büßen
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-07-das-große-promi-büßen@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Das große Promi-Bü
  ßen : montags zwei neue Folgen bei Joyn. Im Free-TV läuft die Staffel ab
@@ -108,7 +108,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Temptation Island VIP
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-07-temptation-island-vip@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Temptation Island VI
  P : immer montags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://w
@@ -121,7 +121,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Prominent verwandt
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-08-prominent-verwandt@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Prominent verwandt :
   ab 10. November immer dienstags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kale
@@ -134,7 +134,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Reality-Backpackers bei Joyn
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-08-reality-backpackers-bei-joyn@trash-tv-kalender
 DESCRIPTION:start am: Reality-Backpackers bei Joyn – Start am 8. Dezembe
  r\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://www.tvmovie.de/news/trash-
@@ -146,7 +146,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Love Island VIP auf RTL+ und RTL2
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-09-love-island-vip-auf-rtl-und-rtl2@trash-tv-kalender
 DESCRIPTION:finale am: Love Island VIP auf RTL+ und RTL2 – Finale am 9. 
  Dezember\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://www.tvmovie.de/news
@@ -158,7 +158,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Club der Reality Detektive
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-10-club-der-reality-detektive@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Club der Reality Det
  ektive : immer donnerstags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender\n
@@ -171,7 +171,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Der Promihof 2026
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-10-der-promihof-2026@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Der Promihof 2026 : 
  immer donnerstags bei RTL+ sowie um 22.15 Uhr bei RTLZWEI\n\nQuelle: TVMov
@@ -184,7 +184,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Die Schweizer „Bachelorette“ mit Ariel
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-10-die-schweizer-bachelorette-mit-ariel@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Die Schweizer „Bac
  helorette“ mit Ariel : ab 5. November immer donnerstags eine Folge bei R
@@ -197,7 +197,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Forsthaus Rampensau (AUT und DE)
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-11-forsthaus-rampensau-aut-und-de@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Forsthaus Rampensau 
  (AUT und DE): immer freitags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender
@@ -210,7 +210,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Das große Promi-Büßen
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-14-das-große-promi-büßen@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Das große Promi-Bü
  ßen : montags zwei neue Folgen bei Joyn. Im Free-TV läuft die Staffel ab
@@ -224,7 +224,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Temptation Island VIP
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-14-temptation-island-vip@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Temptation Island VI
  P : immer montags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://w
@@ -237,7 +237,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Prominent verwandt
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-15-prominent-verwandt@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Prominent verwandt :
   ab 10. November immer dienstags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kale
@@ -250,7 +250,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Club der Reality Detektive
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-17-club-der-reality-detektive@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Club der Reality Det
  ektive : immer donnerstags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender\n
@@ -263,7 +263,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Der Promihof 2026
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-17-der-promihof-2026@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Der Promihof 2026 : 
  immer donnerstags bei RTL+ sowie um 22.15 Uhr bei RTLZWEI\n\nQuelle: TVMov
@@ -276,7 +276,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Der Promihof 2026 bei RTL+ sowie um 22.15 Uhr bei RTLZWEI
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-17-der-promihof-2026-bei-rtl-sowie-um-2215-uhr-bei-rtlzwei@tra
  sh-tv-kalender
 DESCRIPTION:finale am: Der Promihof 2026 bei RTL+ sowie um 22.15 Uhr bei R
@@ -290,7 +290,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Die Schweizer „Bachelorette“ mit Ariel
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-17-die-schweizer-bachelorette-mit-ariel@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Die Schweizer „Bac
  helorette“ mit Ariel : ab 5. November immer donnerstags eine Folge bei R
@@ -303,7 +303,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Die Schweizer „Bachelorette“ mit Ariel bei RTL+
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-17-die-schweizer-bachelorette-mit-ariel-bei-rtl@trash-tv-kalen
  der
 DESCRIPTION:finale am: Die Schweizer „Bachelorette“ mit Ariel bei RTL+
@@ -317,7 +317,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Forsthaus Rampensau (AUT und DE)
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-18-forsthaus-rampensau-aut-und-de@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Forsthaus Rampensau 
  (AUT und DE): immer freitags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender
@@ -330,7 +330,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Das große Promi-Büßen
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-21-das-große-promi-büßen@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Das große Promi-Bü
  ßen : montags zwei neue Folgen bei Joyn. Im Free-TV läuft die Staffel ab
@@ -344,7 +344,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Temptation Island VIP
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-21-temptation-island-vip@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Temptation Island VI
  P : immer montags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://w
@@ -357,7 +357,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Prominent verwandt
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-22-prominent-verwandt@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Prominent verwandt :
   ab 10. November immer dienstags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kale
@@ -370,7 +370,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Club der Reality Detektive
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-24-club-der-reality-detektive@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Club der Reality Det
  ektive : immer donnerstags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender\n
@@ -383,7 +383,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Der Promihof 2026
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-24-der-promihof-2026@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Der Promihof 2026 : 
  immer donnerstags bei RTL+ sowie um 22.15 Uhr bei RTLZWEI\n\nQuelle: TVMov
@@ -396,7 +396,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Die Schweizer „Bachelorette“ mit Ariel
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-24-die-schweizer-bachelorette-mit-ariel@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Die Schweizer „Bac
  helorette“ mit Ariel : ab 5. November immer donnerstags eine Folge bei R
@@ -409,7 +409,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Forsthaus Rampensau (AUT und DE)
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-25-forsthaus-rampensau-aut-und-de@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Forsthaus Rampensau 
  (AUT und DE): immer freitags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender
@@ -422,7 +422,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Das große Promi-Büßen
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-28-das-große-promi-büßen@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Das große Promi-Bü
  ßen : montags zwei neue Folgen bei Joyn. Im Free-TV läuft die Staffel ab
@@ -436,7 +436,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Temptation Island VIP
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-28-temptation-island-vip@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Temptation Island VI
  P : immer montags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://w
@@ -449,7 +449,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Prominent verwandt
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-29-prominent-verwandt@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Prominent verwandt :
   ab 10. November immer dienstags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kale
@@ -462,7 +462,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Club der Reality Detektive
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-31-club-der-reality-detektive@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Club der Reality Det
  ektive : immer donnerstags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender\n
@@ -475,7 +475,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Der Promihof 2026
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-31-der-promihof-2026@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Der Promihof 2026 : 
  immer donnerstags bei RTL+ sowie um 22.15 Uhr bei RTLZWEI\n\nQuelle: TVMov
@@ -488,7 +488,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Die Schweizer „Bachelorette“ mit Ariel
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2026-12-31-die-schweizer-bachelorette-mit-ariel@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Die Schweizer „Bac
  helorette“ mit Ariel : ab 5. November immer donnerstags eine Folge bei R
@@ -501,7 +501,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Forsthaus Rampensau (AUT und DE)
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-01-forsthaus-rampensau-aut-und-de@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Forsthaus Rampensau 
  (AUT und DE): immer freitags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender
@@ -514,7 +514,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Das große Promi-Büßen
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-04-das-große-promi-büßen@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Das große Promi-Bü
  ßen : montags zwei neue Folgen bei Joyn. Im Free-TV läuft die Staffel ab
@@ -528,7 +528,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Temptation Island VIP
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-04-temptation-island-vip@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Temptation Island VI
  P : immer montags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://w
@@ -541,7 +541,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Prominent verwandt
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-05-prominent-verwandt@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Prominent verwandt :
   ab 10. November immer dienstags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kale
@@ -554,7 +554,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Club der Reality Detektive
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-07-club-der-reality-detektive@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Club der Reality Det
  ektive : immer donnerstags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender\n
@@ -567,7 +567,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Der Promihof 2026
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-07-der-promihof-2026@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Der Promihof 2026 : 
  immer donnerstags bei RTL+ sowie um 22.15 Uhr bei RTLZWEI\n\nQuelle: TVMov
@@ -580,7 +580,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Die Schweizer „Bachelorette“ mit Ariel
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-07-die-schweizer-bachelorette-mit-ariel@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Die Schweizer „Bac
  helorette“ mit Ariel : ab 5. November immer donnerstags eine Folge bei R
@@ -593,7 +593,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Forsthaus Rampensau (AUT und DE)
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-08-forsthaus-rampensau-aut-und-de@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Forsthaus Rampensau 
  (AUT und DE): immer freitags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender
@@ -606,7 +606,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Das große Promi-Büßen
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-11-das-große-promi-büßen@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Das große Promi-Bü
  ßen : montags zwei neue Folgen bei Joyn. Im Free-TV läuft die Staffel ab
@@ -620,7 +620,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Temptation Island VIP
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-11-temptation-island-vip@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Temptation Island VI
  P : immer montags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://w
@@ -633,7 +633,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Prominent verwandt
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-12-prominent-verwandt@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Prominent verwandt :
   ab 10. November immer dienstags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kale
@@ -646,7 +646,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Club der Reality Detektive
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-14-club-der-reality-detektive@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Club der Reality Det
  ektive : immer donnerstags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender\n
@@ -659,7 +659,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Der Promihof 2026
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-14-der-promihof-2026@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Der Promihof 2026 : 
  immer donnerstags bei RTL+ sowie um 22.15 Uhr bei RTLZWEI\n\nQuelle: TVMov
@@ -672,7 +672,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Die Schweizer „Bachelorette“ mit Ariel
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-14-die-schweizer-bachelorette-mit-ariel@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Die Schweizer „Bac
  helorette“ mit Ariel : ab 5. November immer donnerstags eine Folge bei R
@@ -685,7 +685,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Forsthaus Rampensau (AUT und DE)
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-15-forsthaus-rampensau-aut-und-de@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Forsthaus Rampensau 
  (AUT und DE): immer freitags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender
@@ -698,7 +698,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Das große Promi-Büßen
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-18-das-große-promi-büßen@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Das große Promi-Bü
  ßen : montags zwei neue Folgen bei Joyn. Im Free-TV läuft die Staffel ab
@@ -712,7 +712,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Temptation Island VIP
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-18-temptation-island-vip@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Temptation Island VI
  P : immer montags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://w
@@ -725,7 +725,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Prominent verwandt
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-19-prominent-verwandt@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Prominent verwandt :
   ab 10. November immer dienstags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kale
@@ -738,7 +738,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Club der Reality Detektive
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-21-club-der-reality-detektive@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Club der Reality Det
  ektive : immer donnerstags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender\n
@@ -751,7 +751,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Der Promihof 2026
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-21-der-promihof-2026@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Der Promihof 2026 : 
  immer donnerstags bei RTL+ sowie um 22.15 Uhr bei RTLZWEI\n\nQuelle: TVMov
@@ -764,7 +764,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Die Schweizer „Bachelorette“ mit Ariel
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-21-die-schweizer-bachelorette-mit-ariel@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Die Schweizer „Bac
  helorette“ mit Ariel : ab 5. November immer donnerstags eine Folge bei R
@@ -777,7 +777,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Forsthaus Rampensau (AUT und DE)
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-22-forsthaus-rampensau-aut-und-de@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Forsthaus Rampensau 
  (AUT und DE): immer freitags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender
@@ -790,7 +790,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Das große Promi-Büßen
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-25-das-große-promi-büßen@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Das große Promi-Bü
  ßen : montags zwei neue Folgen bei Joyn. Im Free-TV läuft die Staffel ab
@@ -804,7 +804,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Temptation Island VIP
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-25-temptation-island-vip@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Temptation Island VI
  P : immer montags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://w
@@ -817,7 +817,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Prominent verwandt
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-26-prominent-verwandt@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Prominent verwandt :
   ab 10. November immer dienstags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kale
@@ -830,7 +830,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Club der Reality Detektive
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-28-club-der-reality-detektive@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Club der Reality Det
  ektive : immer donnerstags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender\n
@@ -843,7 +843,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Der Promihof 2026
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-28-der-promihof-2026@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Der Promihof 2026 : 
  immer donnerstags bei RTL+ sowie um 22.15 Uhr bei RTLZWEI\n\nQuelle: TVMov
@@ -856,7 +856,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Die Schweizer „Bachelorette“ mit Ariel
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-28-die-schweizer-bachelorette-mit-ariel@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Die Schweizer „Bac
  helorette“ mit Ariel : ab 5. November immer donnerstags eine Folge bei R
@@ -869,7 +869,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Forsthaus Rampensau (AUT und DE)
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-01-29-forsthaus-rampensau-aut-und-de@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Forsthaus Rampensau 
  (AUT und DE): immer freitags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender
@@ -882,7 +882,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Das große Promi-Büßen
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-01-das-große-promi-büßen@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Das große Promi-Bü
  ßen : montags zwei neue Folgen bei Joyn. Im Free-TV läuft die Staffel ab
@@ -896,7 +896,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Temptation Island VIP
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-01-temptation-island-vip@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Temptation Island VI
  P : immer montags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://w
@@ -909,7 +909,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Prominent verwandt
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-02-prominent-verwandt@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Prominent verwandt :
   ab 10. November immer dienstags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kale
@@ -922,7 +922,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Club der Reality Detektive
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-04-club-der-reality-detektive@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Club der Reality Det
  ektive : immer donnerstags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender\n
@@ -935,7 +935,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Der Promihof 2026
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-04-der-promihof-2026@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Der Promihof 2026 : 
  immer donnerstags bei RTL+ sowie um 22.15 Uhr bei RTLZWEI\n\nQuelle: TVMov
@@ -948,7 +948,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Die Schweizer „Bachelorette“ mit Ariel
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-04-die-schweizer-bachelorette-mit-ariel@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Die Schweizer „Bac
  helorette“ mit Ariel : ab 5. November immer donnerstags eine Folge bei R
@@ -961,7 +961,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Forsthaus Rampensau (AUT und DE)
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-05-forsthaus-rampensau-aut-und-de@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Forsthaus Rampensau 
  (AUT und DE): immer freitags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender
@@ -974,7 +974,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Das große Promi-Büßen
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-08-das-große-promi-büßen@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Das große Promi-Bü
  ßen : montags zwei neue Folgen bei Joyn. Im Free-TV läuft die Staffel ab
@@ -988,7 +988,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Temptation Island VIP
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-08-temptation-island-vip@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Temptation Island VI
  P : immer montags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://w
@@ -1001,7 +1001,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Prominent verwandt
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-09-prominent-verwandt@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Prominent verwandt :
   ab 10. November immer dienstags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kale
@@ -1014,7 +1014,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Club der Reality Detektive
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-11-club-der-reality-detektive@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Club der Reality Det
  ektive : immer donnerstags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender\n
@@ -1027,7 +1027,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Der Promihof 2026
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-11-der-promihof-2026@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Der Promihof 2026 : 
  immer donnerstags bei RTL+ sowie um 22.15 Uhr bei RTLZWEI\n\nQuelle: TVMov
@@ -1040,7 +1040,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Die Schweizer „Bachelorette“ mit Ariel
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-11-die-schweizer-bachelorette-mit-ariel@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Die Schweizer „Bac
  helorette“ mit Ariel : ab 5. November immer donnerstags eine Folge bei R
@@ -1053,7 +1053,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Forsthaus Rampensau (AUT und DE)
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-12-forsthaus-rampensau-aut-und-de@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Forsthaus Rampensau 
  (AUT und DE): immer freitags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender
@@ -1066,7 +1066,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Das große Promi-Büßen
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-15-das-große-promi-büßen@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Das große Promi-Bü
  ßen : montags zwei neue Folgen bei Joyn. Im Free-TV läuft die Staffel ab
@@ -1080,7 +1080,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Temptation Island VIP
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-15-temptation-island-vip@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Temptation Island VI
  P : immer montags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://w
@@ -1093,7 +1093,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Prominent verwandt
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-16-prominent-verwandt@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Prominent verwandt :
   ab 10. November immer dienstags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kale
@@ -1106,7 +1106,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Club der Reality Detektive
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-18-club-der-reality-detektive@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Club der Reality Det
  ektive : immer donnerstags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender\n
@@ -1119,7 +1119,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Der Promihof 2026
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-18-der-promihof-2026@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Der Promihof 2026 : 
  immer donnerstags bei RTL+ sowie um 22.15 Uhr bei RTLZWEI\n\nQuelle: TVMov
@@ -1132,7 +1132,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Die Schweizer „Bachelorette“ mit Ariel
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-18-die-schweizer-bachelorette-mit-ariel@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Die Schweizer „Bac
  helorette“ mit Ariel : ab 5. November immer donnerstags eine Folge bei R
@@ -1145,7 +1145,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Forsthaus Rampensau (AUT und DE)
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-19-forsthaus-rampensau-aut-und-de@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Forsthaus Rampensau 
  (AUT und DE): immer freitags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender
@@ -1158,7 +1158,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Das große Promi-Büßen
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-22-das-große-promi-büßen@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Das große Promi-Bü
  ßen : montags zwei neue Folgen bei Joyn. Im Free-TV läuft die Staffel ab
@@ -1172,7 +1172,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Temptation Island VIP
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-22-temptation-island-vip@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Temptation Island VI
  P : immer montags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://w
@@ -1185,7 +1185,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Prominent verwandt
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-23-prominent-verwandt@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Prominent verwandt :
   ab 10. November immer dienstags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kale
@@ -1198,7 +1198,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Club der Reality Detektive
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-25-club-der-reality-detektive@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Club der Reality Det
  ektive : immer donnerstags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender\n
@@ -1211,7 +1211,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Der Promihof 2026
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-25-der-promihof-2026@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Der Promihof 2026 : 
  immer donnerstags bei RTL+ sowie um 22.15 Uhr bei RTLZWEI\n\nQuelle: TVMov
@@ -1224,7 +1224,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Die Schweizer „Bachelorette“ mit Ariel
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-25-die-schweizer-bachelorette-mit-ariel@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Die Schweizer „Bac
  helorette“ mit Ariel : ab 5. November immer donnerstags eine Folge bei R
@@ -1237,7 +1237,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Forsthaus Rampensau (AUT und DE)
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-02-26-forsthaus-rampensau-aut-und-de@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Forsthaus Rampensau 
  (AUT und DE): immer freitags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender
@@ -1250,7 +1250,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Das große Promi-Büßen
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-03-01-das-große-promi-büßen@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Das große Promi-Bü
  ßen : montags zwei neue Folgen bei Joyn. Im Free-TV läuft die Staffel ab
@@ -1264,7 +1264,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Temptation Island VIP
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-03-01-temptation-island-vip@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Temptation Island VI
  P : immer montags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kalender\nhttps://w
@@ -1277,7 +1277,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Prominent verwandt
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-03-02-prominent-verwandt@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Prominent verwandt :
   ab 10. November immer dienstags auf RTL+\n\nQuelle: TVMovie Trash-TV-Kale
@@ -1290,7 +1290,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Club der Reality Detektive
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-03-04-club-der-reality-detektive@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Club der Reality Det
  ektive : immer donnerstags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender\n
@@ -1303,7 +1303,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Der Promihof 2026
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-03-04-der-promihof-2026@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Der Promihof 2026 : 
  immer donnerstags bei RTL+ sowie um 22.15 Uhr bei RTLZWEI\n\nQuelle: TVMov
@@ -1316,7 +1316,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Die Schweizer „Bachelorette“ mit Ariel
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-03-04-die-schweizer-bachelorette-mit-ariel@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Die Schweizer „Bac
  helorette“ mit Ariel : ab 5. November immer donnerstags eine Folge bei R
@@ -1329,7 +1329,7 @@ BEGIN:VEVENT
 SUMMARY:📺 Forsthaus Rampensau (AUT und DE)
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
-DTSTAMP:20261205T130320Z
+DTSTAMP:20261206T125942Z
 UID:2027-03-05-forsthaus-rampensau-aut-und-de@trash-tv-kalender
 DESCRIPTION:Wöchentlicher Termin / laufende Sendung: Forsthaus Rampensau 
  (AUT und DE): immer freitags auf Joyn\n\nQuelle: TVMovie Trash-TV-Kalender
